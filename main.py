@@ -29,6 +29,21 @@ def emit(path=Path("/output/entry.txt")):
     return path
 
 
+def slots():
+    """List the photographic choices the recipe pins down."""
+    return ["framing", "background", "lighting", "style", "avoid"]
+
+
+def swap(product):
+    """Fill the product slot with a concrete name and material."""
+    return RECIPE.replace("[PRODUCT=name+material+colour]", product)
+
+
+def example():
+    """Return only the worked candle-jar example from the recipe."""
+    return RECIPE.split("EXAMPLE: ", 1)[1]
+
+
 write_entry = emit
 
 if __name__ == "__main__":
