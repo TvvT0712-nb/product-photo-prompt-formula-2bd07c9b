@@ -1,8 +1,8 @@
-"""Write the product-photo prompt formula entry to /output/entry.txt."""
+"""Drop the studio product-photo prompt recipe at /output/entry.txt."""
 
 from pathlib import Path
 
-ENTRY = (
+RECIPE = (
     "FORMULA (swap [PRODUCT=name+material+colour]):\n"
     '"Studio e-commerce photo of [PRODUCT], centred, 75% of square '
     "frame, front three-quarter, eye-level, 85mm lens, f/8, all sharp; "
@@ -19,16 +19,17 @@ ENTRY = (
     'added text, glare."'
 )
 
+ENTRY = RECIPE
 
-def write_entry(path: Path = Path("/output/entry.txt")) -> None:
+
+def emit(path=Path("/output/entry.txt")):
+    """Persist the recipe, making the output folder when needed."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(ENTRY, encoding="utf-8")
+    path.write_text(RECIPE, encoding="utf-8")
+    return path
 
 
-def formula_text():
-    """Let other scripts reuse the same studio prompt wording."""
-    return ENTRY
-
+write_entry = emit
 
 if __name__ == "__main__":
-    write_entry()
+    emit()
