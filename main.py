@@ -44,6 +44,21 @@ def example():
     return RECIPE.split("EXAMPLE: ", 1)[1]
 
 
+def background_for(product_colour):
+    """White goods need grey sweep so edges stay visible."""
+    return "pale-grey" if product_colour == "white" else "matte-white"
+
+
+def lighting_ratio():
+    """Key light dominates fill by three to one in this recipe."""
+    return (3, 1)
+
+
+def frame_share():
+    """Product occupies three quarters of the square frame."""
+    return 0.75
+
+
 write_entry = emit
 
 if __name__ == "__main__":
