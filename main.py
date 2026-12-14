@@ -6,9 +6,10 @@ RECIPE = (
     "FORMULA [PRODUCT=name+material+colour]:\n"
     '"Studio e-commerce shot of [PRODUCT], centred, 75% of square '
     "frame, front three-quarter, eye-level, 85mm, f/8, all sharp; "
-    "matte-white sweep (pale-grey for white goods); 5500K softbox "
+    "matte-white background sweep (pale-grey for white goods); "
+    "5500K softbox "
     "45 degrees upper-left, weak right fill 3:1, rim light, contact "
-    "shadow; clean minimal premium, true colours; no duplicates, "
+    "shadow; style clean minimal premium, true colours; no duplicates, "
     'hands, props, text, watermark, glare, distortion."\n'
     'EXAMPLE: "Matte sage ceramic candle jar, wooden lid, cream '
     "label, centred 75% frame, label readable, front three-quarter, "
