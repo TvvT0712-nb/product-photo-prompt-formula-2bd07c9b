@@ -25,5 +25,10 @@ def write_entry(path: Path = Path("/output/entry.txt")) -> None:
     path.write_text(ENTRY, encoding="utf-8")
 
 
+def formula_text():
+    """Let other scripts reuse the same studio prompt wording."""
+    return ENTRY
+
+
 if __name__ == "__main__":
     write_entry()
